@@ -1,0 +1,42 @@
+[
+    {
+        "userid":1,
+        "at":"",
+        "lname":"",
+        "fname":"",
+        "fathers_name":"",
+        "date_birth":"DD-MM-YYYY",
+        "address":"",
+        "city":"",
+        "tk":"",
+        "country":"",
+        "tel":"",
+        "mobile":"",
+        "email":"",
+        "intro_date":"DD-MM-YYYY",
+        "end_date":"DD-MM-YYYY",
+        "status":"active",
+        "cat_user":"Εργαζόμενος ή Μαθητής ή Μέλος",
+        "password":"member"
+    },
+    {
+        "userid":1,
+        "at":"",
+        "lname":"",
+        "fname":"",
+        "fathers_name":"",
+        "date_birth":"DD-MM-YYYY",
+        "address":"",
+        "city":"",
+        "tk":"",
+        "country":"",
+        "tel":"",
+        "mobile":"",
+        "email":"",
+        "intro_date":"DD-MM-YYYY",
+        "end_date":"DD-MM-YYYY",
+        "status":"active",
+        "cat_user":"Εργαζόμενος ή Μαθητής ή Μέλος",
+        "password":"member"
+    }
+]
